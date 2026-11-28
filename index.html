@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sinop Balık Evi — Your catch, our fire · Karaköy fish market</title>
+<meta name="description" content="Next to the Karaköy fish market: bring the fish you bought and we'll clean and grill it, or choose from ours. Fixed cooking fee agreed first, itemised bill, rakı and meze. Open daily 08:30–02:00.">
+<meta property="og:image" content="https://lh3.googleusercontent.com/grass-cs/AABkmLfmgH_QmrP3wzZDKinaV9xGQ7jHmAbQhnHkIdhrU32scvxEgjkc-GW0mrOCLlwHf7OfR3iy4l2MIwMI4whbsv5fE11OVGVfyiEkEAj3tRCVIA2OoVgtfIOzuPdFXYjlvn31jSkblw=w1200">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+:root{
+  --bg:#f5eee3;--bg-alt:#ebe1d1;--fg:#1d2a2c;--muted:#5d6a6b;--card:#fffaf2;--line:rgba(29,42,44,.14);
+  --accent:#c2502e;--on-accent:#fff;--accent-soft:rgba(194,80,46,.11);--teal:#11353b;--sand:#e8d9bf;
+  --nav-bg:rgba(245,238,227,.9);--radius:14px;--radius-btn:10px;
+  --font-display:'Cormorant Garamond',Georgia,serif;--font-body:'Karla',system-ui,sans-serif;--display-weight:700;--display-tracking:-.01em;
+}
+em.t{font-style:italic;color:var(--accent)}
+.shero{display:grid;grid-template-columns:1fr 1.1fr;min-height:100svh;background:var(--teal);color:#f5eee3}
+.shero-text{display:flex;flex-direction:column;justify-content:center;padding-block:140px 70px;padding-inline:max(24px,calc((100vw - 1200px)/2)) clamp(24px,5vw,80px)}
+.shero h1{font-size:clamp(54px,7vw,112px);line-height:.92}
+.shero h1 em{color:#f0a37f}
+.shero .lead{margin-top:24px;font-size:19px;opacity:.9;max-width:46ch}
+.shero .eyebrow{color:#f0a37f}
+.shero-media{position:relative;overflow:hidden}
+.shero-media::before{content:"";position:absolute;inset:0 0 auto;height:150px;background:linear-gradient(rgba(17,53,59,.75),transparent);z-index:1;pointer-events:none}
+.shero-media>img{width:100%;height:100%;object-fit:cover;animation:heroZoom 16s cubic-bezier(.2,.6,.2,1) forwards;transform:scale(1.08)}
+.inset{position:absolute;inset-inline-start:-70px;bottom:70px;width:220px;aspect-ratio:1;border-radius:50%;overflow:hidden;border:8px solid var(--teal);box-shadow:0 30px 60px -20px rgba(0,0,0,.6);z-index:2}
+.inset img{width:100%;height:100%;object-fit:cover}
+.shero .pill{background:rgba(245,238,227,.1)}
+.nav{--nav-fg-top:#f5eee3}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:h}
+.how-step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:34px;position:relative;overflow:hidden}
+.how-step::before{counter-increment:h;content:counter(h);font-family:var(--font-display);font-size:150px;line-height:.8;color:var(--accent);opacity:.14;position:absolute;inset-inline-end:16px;top:10px}
+.how-step .ico{width:52px;height:52px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-size:24px;margin-bottom:18px}
+.how-step h3{font-size:30px}
+.how-step p{color:var(--muted);margin-top:10px}
+.rules{background:var(--teal);color:#f5eee3}
+.rules .section-head p{color:rgba(245,238,227,.75)}
+.rules .eyebrow{color:#f0a37f}
+.rule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(245,238,227,.15)}
+.rule{padding-block:34px;padding-inline:0 30px;border-bottom:1px solid rgba(245,238,227,.15)}
+.rule:not(:nth-child(3n)){border-inline-end:1px solid rgba(245,238,227,.15)}
+.rule:not(:nth-child(3n+1)){padding-inline-start:30px}
+.rule b{font-family:var(--font-display);font-size:58px;line-height:1;color:#f0a37f;display:block}
+.rule h3{font-size:27px;margin-top:10px}
+.rule p{color:rgba(245,238,227,.75);margin-top:8px;font-size:16px}
+.review-feature{--feature-bg:var(--teal);--feature-fg:#f5eee3}
+.score .five{font-family:var(--font-display);font-size:90px;line-height:1;color:var(--accent)}
+.item-price.tbd{color:var(--muted);font-family:var(--font-body);font-size:15px;letter-spacing:.2em}
+.item-name small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+.byo{margin-bottom:30px;padding:24px 28px;border-radius:var(--radius);background:var(--sand);display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.byo b{font-family:var(--font-display);font-size:28px}
+@media(max-width:960px){.shero{grid-template-columns:1fr}.shero-media{min-height:60vh;order:-1}.shero-text{padding:40px 24px 60px}.inset{inset-inline-start:20px;bottom:-40px;width:150px}.how,.rule-grid{grid-template-columns:1fr}.rule,.rule:not(:nth-child(3n+1)){padding:28px 0;border-inline-end:0!important}}
+</style>
+</head>
+<body data-phone="905330582757" data-hours='["08:30-02:00","08:30-02:00","08:30-02:00","08:30-02:00","08:30-02:00","08:30-02:00","08:30-02:00"]'>
+
+<header class="nav">
+  <div class="container">
+    <a href="#top" class="brand">Sinop Balık Evi<small>Karaköy · by the fish market</small></a>
+    <nav class="nav-links">
+      <a href="#how" data-i18n="nav.how">Bring your fish</a>
+      <a href="#rules" data-i18n="nav.rules">No surprises</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#visit" data-i18n="nav.visit">Find us</a>
+    </nav>
+    <div class="lang"><button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button></div>
+    <a class="btn btn-primary btn-sm btn-nav" data-wa="catch"><i data-icon="wa"></i><span data-i18n="cta.catch.short">Today's catch</span></a>
+  </div>
+</header>
+
+<section class="shero" id="top">
+  <div class="shero-text">
+    <span class="eyebrow" data-i18n="hero.eyebrow">Fermeneciler Cd. · by the Karaköy fish market</span>
+    <h1 style="margin-top:22px" data-i18n="hero.h1">Your catch. <em>Our fire.</em></h1>
+    <p class="lead" data-i18n="hero.lead">Buy your fish at the market next door, or pick one from our display. We'll clean it, grill it and bring it out with salad, spicy ezme and warm bread. You'll know the cooking fee before anything goes on the fire.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" data-wa="catch"><i data-icon="wa"></i><span data-i18n="cta.catch">Ask today's catch on WhatsApp</span></a>
+      <a class="btn btn-ghost" href="#how"><span data-i18n="cta.how">How it works</span><i data-icon="arrow"></i></a>
+    </div>
+    <div class="hero-meta">
+      <span class="pill"><span class="stars" data-stars="5"></span><span data-i18n="hero.five">94 five-star Google reviews</span></span>
+      <span class="pill"><i data-icon="heart"></i><span data-i18n="hero.pushy">“Not pushy at all”</span></span>
+      <span class="pill" data-status></span>
+    </div>
+  </div>
+  <div class="shero-media">
+    <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfmgH_QmrP3wzZDKinaV9xGQ7jHmAbQhnHkIdhrU32scvxEgjkc-GW0mrOCLlwHf7OfR3iy4l2MIwMI4whbsv5fE11OVGVfyiEkEAj3tRCVIA2OoVgtfIOzuPdFXYjlvn31jSkblw=w1800" alt="Mixed grilled fish platter with tomatoes and greens">
+    <div class="inset"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdPH372WEPkKjO88dyJwtYQcDRSbt9qa-XRi04d7CMkgslyYURmbWWN50C218IBz4enoQVguGEuSabqL4ykpIJmWqsQ-wRmbGYghx9PKj2aK8gtgd8nn0QGrl5SIJjpUFW_wddT=w500" alt="Rakı by candlelight"></div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="how.eyebrow">Bought fish at the market?</span><h2 data-i18n="how.h2">We'll cook it. <em class="t">Here's how.</em></h2><p data-i18n="how.p">The Karaköy fish market is a couple of minutes' walk from our door. People buy fish, crabs and calamari there and bring them to us for dinner.</p></div>
+    <div class="how">
+      <div class="how-step reveal"><div class="ico"><i data-icon="fish"></i></div><h3 data-i18n="how.1h">Choose your fish</h3><p data-i18n="how.1p">At the market next door, or from our display. Not sure what's good today? Ask us, we'll be honest.</p></div>
+      <div class="how-step reveal d1"><div class="ico"><i data-icon="receipt"></i></div><h3 data-i18n="how.2h">Agree the fee first</h3><p data-i18n="how.2p">The cooking fee is on our board and we say it out loud before anything goes on the fire. Sides and drinks only if you order them.</p></div>
+      <div class="how-step reveal d2"><div class="ico"><i data-icon="flame"></i></div><h3 data-i18n="how.3h">We clean & cook</h3><p data-i18n="how.3p">Gutted and cleaned, small fish one by one, then grilled, pan-fried, or boiled if it's crab. Comes with salad, ezme and bread.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section rules" id="rules">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="r.eyebrow">The Sinop rules</span><h2 data-i18n="r.h2">No surprises. Not on the table, not on the bill.</h2><p data-i18n="r.p">Fish places around the market don't always have the best name. These are the rules our team works by. Ask any of us.</p></div>
+    <div class="rule-grid">
+      <div class="rule reveal"><b>01</b><h3 data-i18n="r.1h">Fee said first</h3><p data-i18n="r.1p">Fixed, written on the board, and confirmed with you before we start.</p></div>
+      <div class="rule reveal d1"><b>02</b><h3 data-i18n="r.2h">Only what you order</h3><p data-i18n="r.2p">No plates “just show up”. If it's on your table, you asked for it.</p></div>
+      <div class="rule reveal d2"><b>03</b><h3 data-i18n="r.3h">No hidden service charge</h3><p data-i18n="r.3p">If there's a service fee, it's printed on the menu. If it isn't there, there isn't one.</p></div>
+      <div class="rule reveal"><b>04</b><h3 data-i18n="r.4h">The bill matches</h3><p data-i18n="r.4p">Line by line. One guest put it simply: “the bill matched exactly what we ordered”.</p></div>
+      <div class="rule reveal d1"><b>05</b><h3 data-i18n="r.5h">Never pushy</h3><p data-i18n="r.5p">Look at the menu, walk on, come back later. Nobody will try to pull you in.</p></div>
+      <div class="rule reveal d2"><b>06</b><h3 data-i18n="r.6h">Fruit & tea on us</h3><p data-i18n="r.6p">Seasonal fruit and Turkish tea after dinner. We'll tell you they're free, so there's no guessing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="container" data-tabs>
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="menu.eyebrow">Menu</span><h2 data-i18n="menu.h2">From the fire & the meze tray</h2><p data-i18n="menu.p">Prices are on the menu at your table and in our WhatsApp. Fish of the day is sold by the kilo and weighed in front of you.</p></div>
+    <div class="byo reveal"><b data-i18n="menu.byo">Bring your own catch</b><span class="muted" data-i18n="menu.byo.p">Fixed cooking fee per person, salad, ezme and bread included:</span><span class="item-price tbd">₺ ··· / person</span></div>
+    <div class="tabs reveal">
+      <button class="tab active" data-tab="fire">From the fire</button>
+      <button class="tab" data-tab="sea">Seafood</button>
+      <button class="tab" data-tab="meze">Meze</button>
+      <button class="tab" data-tab="drinks">Rakı & drinks</button>
+    </div>
+    <div class="panel active" data-panel="fire">
+      <div class="item"><div class="item-top"><span class="item-name">Izgara Levrek <span class="tag">guest favourite</span><small>Grilled sea bass</small></span><span class="leader"></span><span class="item-price tbd">₺ ··· / kg</span></div><p class="item-desc">Whole fish from the grill with spicy tomato ezme. One guest called it some of the best food they had in Istanbul.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Günün Balığı<small>Catch of the day</small></span><span class="leader"></span><span class="item-price tbd">₺ ··· / kg</span></div><p class="item-desc">Ask the waiter what came in this morning. Weighed at your table.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Karışık Izgara<small>Mixed fish grill for two</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Several fish from the grill with charred tomatoes, peppers and greens.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Somon Izgara<small>Grilled salmon steak</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">With lemon and a fresh side salad.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Balık Dürüm<small>Fish wrap</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Grilled fish in lavash. A quick lunch after the market.</p></div>
+    </div>
+    <div class="panel" data-panel="sea">
+      <div class="item"><div class="item-top"><span class="item-name">Tereyağlı Karides<small>Shrimp in butter</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Sizzling in butter. People keep mentioning it.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Kalamar<small>Calamari</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Fried or in tomato sauce.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Yengeç<small>Crab</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Boiled until sweet. Bring yours from the market or ask for ours.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Tava Balık<small>Pan-fried small fish</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">Small fish cleaned one by one and fried crisp.</p></div>
+    </div>
+    <div class="panel" data-panel="meze">
+      <div class="item"><div class="item-top"><span class="item-name">Acılı Ezme<small>Spicy tomato & pepper</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Tarama · Haydari<small>Fish roe dip · yoghurt & herbs</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Mevsim Salata<small>Seasonal salad</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Meze Tabağı<small>Mixed meze plate</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">A bit of everything from the tray, for the table to share.</p></div>
+    </div>
+    <div class="panel" data-panel="drinks">
+      <div class="item"><div class="item-top"><span class="item-name">Rakı<small>Glass · 35 cl · 70 cl</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div><p class="item-desc">What most tables order with grilled fish.</p></div>
+      <div class="item"><div class="item-top"><span class="item-name">Şarap · Bira<small>Wine · Beer</small></span><span class="leader"></span><span class="item-price tbd">₺ ···</span></div></div>
+      <div class="item"><div class="item-top"><span class="item-name">Meyve · Çay<small>Fruit & tea after dinner</small></span><span class="leader"></span><span class="item-price" data-i18n="free">on the house</span></div></div>
+    </div>
+    <p class="menu-note"><i data-icon="receipt"></i><span data-i18n="menu.note">The restaurant fills in the prices here, and they match the printed menu.</span></p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="gal.eyebrow">Gallery</span><h2 data-i18n="gal.h2">Candlelight, rakı and fish off the grill</h2></div>
+    <div class="gallery reveal" style="columns:3 280px">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLe_U5QTN1dMcTCp2AikZpH8vQ9XE9KgXfSU0LY5S_segPnodHDLrn1iG_yGSmjK7s4dxSje-xb1xqskN7bLxx65FUyKc_3NAiN4tiZgEz98Im0bIGXW2tLrd8JNk62NOysUteKk=w800" alt="Whole grilled fish on a wooden board" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfEaPQgtw0oE8buIDkjjCI2WUhvqE2sBGS6ziCMsDoRkFoSYSIaGqsMvVQfIHn72Da9mTYxo_HEg_u2e-YgHtJ4rU9Z30NaM9x2mwMc1_LequN2i7AMHyH2GxqQz_YkaY4JTCI=w800" alt="Sinop Balık Evi facade" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLehq9InIxsP7TQcZC81aNdaXWyfBAlV3fDgikOxJ6GjAPLcASzo5fI9hgIdSq0FQoOLZ5cK41QWBhofyT05lH9XQvqxiSxtTne4FKvQLH7gNGa7SRVizWMdthxy0ABZZ0TbPrKDWQ=w800" alt="Grilled salmon with lemon" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdPH372WEPkKjO88dyJwtYQcDRSbt9qa-XRi04d7CMkgslyYURmbWWN50C218IBz4enoQVguGEuSabqL4ykpIJmWqsQ-wRmbGYghx9PKj2aK8gtgd8nn0QGrl5SIJjpUFW_wddT=w800" alt="Rakı by an oil lamp" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdYJncKkMyYP5GrgAqzt2p7rKrS8dE4ICQ5C4VJTBdrefvjhIbJlk533kEilvNQ1OgaKXf0JXbiIsZI6xMPVoxnnyyEKN5nWdDRw5vgS-JbPVEEerNX-yfZsyN1kDKGE5PMqdU=w800" alt="Sinop Balık Evi terrace with flowers" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfF-yFnHK_uIZPrlm0Dr7RUN_VL8sarqhjki4FGXB4dk2noQzWUWYSi9nhva3ip6_DK4mMXF8G49nfioxPUDDb9GpFaBSVrbTuH11zuLpMKwRpiVpy9JPo6tzznLR7kP8h2t3x7=w800" alt="Pan-fried small fish" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcuhvT13ke0vg6-HFZd5vDIQG8DXnVJtrMfd81vQ3H7N-dkTs8q8my_nmS_Ui8Y8VlLCIoebGCNf5hTSYKQt9Ipq0BJr-1_p5BcDa3PrJNpsno7-2yiQUSFuoyScjxCJaHLmkLc=w800" alt="Calamari in tomato sauce" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="rev.eyebrow">Guests about us</span><h2 data-i18n="rev.h2">“The bill matched <em class="t">exactly</em> what we ordered”</h2><p data-i18n="rev.p">Real Google reviews. If a guest wrote in another language, we translated it.</p></div>
+    <div class="reviews-top">
+      <div class="review-feature reveal">
+        <blockquote data-i18n="rv.1">“WILL COME BACK AGAIN! Amazing grilled fish, super nice staff. They were not pushy at all, offered us free fruit after dinner, and the bill matched exactly what we ordered.”</blockquote>
+        <footer><span class="avatar" style="background:rgba(245,238,227,.15);color:#f5eee3">P</span><span>Petra H.<span class="meta" style="color:inherit;opacity:.75">★★★★★ · <span data-i18n="from.en">Google</span></span></span></footer>
+      </div>
+      <div class="score reveal d2">
+        <span class="five">94</span>
+        <span style="margin-top:6px"><span class="stars" data-stars="5"></span></span>
+        <p class="muted" style="margin:10px 0 24px" data-i18n="rev.five">guests gave Sinop five stars on Google</p>
+        <p class="meta" style="margin-bottom:12px" data-i18n="rev.topics">What guests mention most</p>
+        <div class="chips"><span class="chip"><span data-i18n="ch.1">fish</span><em>30</em></span><span class="chip"><span data-i18n="ch.2">shrimp</span><em>5</em></span><span class="chip"><span data-i18n="ch.3">fish cooking</span><em>3</em></span><span class="chip"><span data-i18n="ch.4">fish wrap</span><em>3</em></span><span class="chip"><span data-i18n="ch.5">not pushy</span><em>2</em></span><span class="chip"><span data-i18n="ch.6">sea bass</span><em>2</em></span></div>
+        <a class="g-link" href="https://maps.google.com/?cid=13340623126617853555" target="_blank" rel="noopener"><i data-icon="google"></i><span data-i18n="rev.all">All reviews on Google</span><i data-icon="arrow"></i></a>
+      </div>
+    </div>
+    <div class="review-grid">
+      <article class="review reveal"><div class="stars" data-stars="5"></div><p data-i18n="rv.2">They cooked our seafood perfectly! <span class="hl">We bought calamari, crabs and fish at the market next door</span>, and they <span class="hl">cleaned our small fish one by one</span> and cooked the crab so it tasted really sweet.</p><footer><span class="avatar">N</span><span>Natasya A.<span class="meta" data-i18n="from.en">Google</span></span></footer></article>
+      <article class="review reveal d1"><div class="stars" data-stars="5"></div><p data-i18n="rv.3">Delicious grilled sea bass, <span class="hl">some of the best food we had in Istanbul.</span> The staff weren't pushy at all and offered us free fruit and Turkish tea. Ask the waiter for the catch of the day.</p><footer><span class="avatar">J</span><span>Joaquin P.<span class="meta" data-i18n="from.en">Google</span></span></footer></article>
+      <article class="review reveal d2"><div class="stars" data-stars="5"></div><p data-i18n="rv.4">Candlelight, music and a dreamy view, <span class="hl">a crackling wood stove</span>, first-class service and a fish platter cooked just right. The best decision for the four of us.</p><footer><span class="avatar">F</span><span>Feee1016<span class="meta" data-i18n="from.de">Google · translated from German</span></span></footer></article>
+      <article class="review reveal"><div class="stars" data-stars="5"></div><p data-i18n="rv.5">A real tradesman. We needed a little fish cooked for our baby and tried ten places. Then we came here; <span class="hl">he cooked it and wouldn't even take money.</span> Thank you.</p><footer><span class="avatar">D</span><span>Doğukan<span class="meta" data-i18n="from.tr">Google · translated from Turkish</span></span></footer></article>
+      <article class="review reveal d1"><div class="stars" data-stars="5"></div><p data-i18n="rv.6"><span class="hl">We bought fish at the market and they cooked it for us here.</span> Everything was great! We got salads too. Very tasty, big portions. Lovely interior and good service!</p><footer><span class="avatar">D</span><span>Daria M.<span class="meta" data-i18n="from.ru">Google · translated from Russian</span></span></footer></article>
+      <article class="review reveal d2"><div class="stars" data-stars="5"></div><p data-i18n="rv.7">My first time here, and it's one of the best places in Karaköy. Relaxed and easy-going. <span class="hl">The rakı, fish and mezes are really good.</span></p><footer><span class="avatar">Ş</span><span>Şaziye B.<span class="meta" data-i18n="from.tr">Google · translated from Turkish</span></span></footer></article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="visit">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow" data-i18n="visit.eyebrow">Find us</span><h2 data-i18n="visit.h2">Fermeneciler Caddesi 23/a</h2><p data-i18n="visit.p">Right by the Karaköy fish market and Galata Bridge. Look for the wooden “Sinop Balık Evi” sign and the flowers on the balcony.</p></div>
+    <div class="visit">
+      <div class="map reveal"><iframe title="Sinop Balık Karaköy on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Sinop%20Bal%C4%B1k%20Karak%C3%B6y%2C%20Fermeneciler%20Cd.%20No%3A23%2Fa%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul&z=17&output=embed"></iframe></div>
+      <div class="info reveal d2">
+        <h3>Sinop Balık Evi</h3>
+        <div class="info-row"><i data-icon="pin"></i><span>Arap Cami, Fermeneciler Cd. No:23/a, 34421 Beyoğlu / İstanbul</span></div>
+        <div class="info-row"><i data-icon="phone"></i><a href="tel:+905330582757" dir="ltr">+90 533 058 27 57</a></div>
+        <div class="info-row"><i data-icon="clock"></i><span data-status></span></div>
+        <table class="hours"><tbody data-hours-table></tbody></table>
+        <div class="btns">
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Sinop%20Bal%C4%B1k%20Karak%C3%B6y%2C%20Fermeneciler%20Cd.%20No%3A23%2Fa%2C%20Beyo%C4%9Flu" target="_blank" rel="noopener"><i data-icon="map"></i><span data-i18n="cta.route">Get directions</span></a>
+          <a class="btn btn-wa btn-sm" data-wa="book"><i data-icon="wa"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#top" class="brand">Sinop Balık Evi<small>Karaköy · by the fish market</small></a>
+    <span>© <span data-year></span> Sinop Balık Karaköy · Fermeneciler Cd. No:23/a, Beyoğlu</span>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a href="tel:+905330582757"><i data-icon="phone"></i><span data-i18n="m.call">Call</span></a>
+  <a class="wa" data-wa="catch"><i data-icon="wa"></i>WhatsApp</a>
+  <a href="#visit"><i data-icon="pin"></i><span data-i18n="m.map">Map</span></a>
+</nav>
+
+<script src="i18n.js"></script>
+<script src="shared/site.js"></script>
+</body>
+</html>
